@@ -118,6 +118,34 @@ export const branches = [
     }
   },
   {
+    key: 'tianquan',
+    title: '张添泉支',
+    group: 'b',
+    gens: ['廿二世', '廿三世', '廿四世'],
+    root: {
+      name: '张添泉', yr: '1921–2016',
+      spouse: { name: '潘娇英', yr: '1933–2014' },
+      children: [
+        {
+          name: '张伟祥', yr: '1956',
+          spouse: { name: '严容意', yr: '1961–2024' },
+          children: [{ name: '张艳', yr: '1986' }]
+        },
+        {
+          name: '张伟棠', yr: '1959',
+          spouse: { name: '李瑞琼', yr: '1968' },
+          children: [{ name: '张茜', yr: '1991' }]
+        },
+        {
+          name: '张伟坤', yr: '1961',
+          spouse: { name: '张伟均', yr: '1961' },
+          children: [{ name: '张斌', yr: '1993' }]
+        },
+        { name: '张伟芬', yr: '1963' }
+      ]
+    }
+  },
+  {
     key: 'qiupeng',
     title: '张秋朋支',
     group: 'b',
