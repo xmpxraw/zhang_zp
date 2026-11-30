@@ -228,6 +228,58 @@ export const branches = [
         { name: '张红珍' }
       ]
     }
+  },
+  {
+    key: 'rixin',
+    title: '张日新支',
+    group: 'a',
+    gens: ['廿一世', '廿二世', '廿三世'],
+    root: {
+      name: '张日新', yr: '1943',
+      spouse: { name: '曾红英', yr: '1951' },
+      children: [
+        { name: '张小红', yr: '1976' },
+        {
+          name: '张远龙', yr: '1978',
+          spouse: { name: '王美芳', yr: '1980' },
+          children: [
+            { name: '张帆', yr: '2004' },
+            { name: '张顺', yr: '2007' }
+          ]
+        },
+        { name: '张远香', yr: '1980' }
+      ]
+    }
+  },
+  {
+    key: 'hongbiao',
+    title: '张洪标支',
+    group: 'b',
+    gens: ['廿三世', '廿四世', '廿五世'],
+    root: {
+      name: '张洪标', yr: '1950',
+      spouse: { name: '肖英华', yr: '1953' },
+      children: [
+        {
+          name: '张伟强', yr: '1975',
+          spouse: { name: '曾小婷', yr: '1978' },
+          children: [
+            { name: '张梓超', yr: '2002' },
+            { name: '张梓晖', yr: '2004' },
+            { name: '张梓湄', yr: '2008' }
+          ]
+        },
+        {
+          name: '张海强', yr: '1977',
+          spouse: { name: '刘红', yr: '1982' },
+          children: [
+            { name: '张剑浩', yr: '2004' },
+            { name: '张梓滢', yr: '2005' }
+          ]
+        },
+        { name: '张海苑', yr: '1979' }
+      ]
+    }
   }
 ]
 
