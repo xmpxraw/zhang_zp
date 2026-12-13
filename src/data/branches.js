@@ -280,6 +280,37 @@ export const branches = [
         { name: '张海苑', yr: '1979' }
       ]
     }
+  },
+  {
+    key: 'zhidao',
+    title: '张志导支',
+    group: 'b',
+    gens: ['廿三世', '廿四世', '廿五世'],
+    root: {
+      name: '张志导', yr: '1938',
+      spouse: { name: '饶任英', yr: '1942' },
+      children: [
+        {
+          name: '张伟恩', yr: '1972',
+          spouse: { name: '罗金红', yr: '1977' },
+          children: [
+            { name: '张威', yr: '1999' },
+            { name: '张强', yr: '2001' }
+          ]
+        },
+        {
+          name: '张伟森', yr: '1973',
+          spouse: { name: '李苑兰', yr: '1980' },
+          children: [
+            { name: '张恩乐', yr: '2006' },
+            { name: '张恩俊', yr: '2009' }
+          ]
+        },
+        { name: '张利霞' },
+        { name: '张春霞' },
+        { name: '张映霞' }
+      ]
+    }
   }
 ]
 
