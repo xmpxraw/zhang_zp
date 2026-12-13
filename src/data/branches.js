@@ -290,6 +290,9 @@ export const branches = [
       name: '张志导', yr: '1938',
       spouse: { name: '饶任英', yr: '1942' },
       children: [
+        { name: '张利霞', yr: '1965' },
+        { name: '张春霞', yr: '1967' },
+        { name: '张映霞', yr: '1968' },
         {
           name: '张伟恩', yr: '1972',
           spouse: { name: '罗金红', yr: '1977' },
@@ -305,10 +308,7 @@ export const branches = [
             { name: '张恩乐', yr: '2006' },
             { name: '张恩俊', yr: '2009' }
           ]
-        },
-        { name: '张利霞' },
-        { name: '张春霞' },
-        { name: '张映霞' }
+        }
       ]
     }
   }
