@@ -288,13 +288,13 @@ export const branches = [
     gens: ['廿三世', '廿四世', '廿五世'],
     root: {
       name: '张志导', yr: '1938',
-      spouse: { name: '饶任英', yr: '1942' },
+      spouse: { name: '饶仕英', yr: '1942' },
       children: [
         { name: '张利霞', yr: '1965' },
         { name: '张春霞', yr: '1967' },
         { name: '张映霞', yr: '1968' },
         {
-          name: '张伟恩', yr: '1972',
+          name: '张伟思', yr: '1972',
           spouse: { name: '罗金红', yr: '1977' },
           children: [
             { name: '张威', yr: '1999' },
